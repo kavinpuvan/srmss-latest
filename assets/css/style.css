@@ -1,0 +1,34 @@
+/* Minimal Custom Overrides for SRMSS */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Sidebar Custom Hover */
+#menu .nav-link:hover:not(.active) {
+    background-color: rgba(13, 110, 253, 0.05);
+    color: #0d6efd !important;
+}
+
+/* Subtle transitions for cards */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+}
+
+/* Chart Canvas Wrapper */
+.chart-area {
+    position: relative;
+    height: 300px;
+    width: 100%;
+}
